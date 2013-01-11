@@ -1,3 +1,5 @@
+This table displays the recommended style guide and link tool to be used for each languages supported in the Google Cloud Platform samples organization.
+
 <table>
   <tr><th>Language</th><th>Style Guide</th><th>Lint Tool</th></tr>
   <tr><td>Python</td><td>PEP 8</td><td>pip8.py or pylint</td></tr>
