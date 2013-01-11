@@ -6,7 +6,7 @@ The [GoogleCloudPlatform Github Organization](https://github.com/GoogleCloudPlat
 
 * Apache 2.0 License file ([LICENSE.md](https://github.com/GoogleCloudPlatform/Home/wiki/Home/LICENSE.md))
 
-* Coding Style Guides [STYLE.html](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE.html)
+* Coding Style Guides ([STYLE.html](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE.html))
 
 Current list of support apps by product area:
 
