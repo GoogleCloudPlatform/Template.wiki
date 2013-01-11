@@ -1,8 +1,8 @@
 ## Project
 
-Description: What does this project do and who does it serve?
+_Description: What does this project do and who does it serve?_
 
-Include authorship, support contact and release information.
+_Include authorship, support contact and release information._
 
 ## Project Setup, Installation, and Configuration
 How do I, as a developer, start working on the project?
