@@ -1,0 +1,10 @@
+<table>
+  <tr><th>Language</th><th>Style Guide</th><th>Lint Tool</th></tr>
+  <tr><td>Python</td><td>PEP 8</td><td>pip8.py or pylint</td></tr>
+  <tr><td>Ruby</td><td>rubyguide</td><td>N/A</td></tr>
+  <tr><td>PHP</td><td>Apache PHP Style Guide</td><td>PHP Sniffer</td></tr>
+  <tr><td>Java</td><td>Oracle’s Java Style Guide</td><td>Checkstyle#</td></tr>
+  <tr><td>Javascript</td><td>Crockford’s Style Guide</td><td>JSlint</td></tr>
+  <tr><td>Go</td><td>gofmt</td><td>gofmt</td></tr>
+  <tr><td>C#</td><td>Java style deviations</td><td>N/A</td></tr>
+</table>
