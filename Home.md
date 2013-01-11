@@ -10,10 +10,8 @@ The [GoogleCloudPlatform Github Organization](https://github.com/GoogleCloudPlat
 
 Current list of supported apps by product area:
 
-* Cross-Cloud
-* * foo
-bar
-* [Google App Engine](https://developers.google.com/appengine/)
-* [Google Compute Engine](https://developers.google.com/compute/)
-* [Google Cloud Storage](https://developers.google.com/storage/)
-* [Google BigQuery](https://developers.google.com/bigquery/)
+## Cross-Cloud
+## [Google App Engine](https://developers.google.com/appengine/)
+### [Google Compute Engine](https://developers.google.com/compute/)
+## [Google Cloud Storage](https://developers.google.com/storage/)
+## [Google BigQuery](https://developers.google.com/bigquery/)
