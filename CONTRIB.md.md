@@ -13,12 +13,11 @@ Follow either of the two links above to access the appropriate CLA and instructi
 
 ## Submitting Patches
 
-1.  Decide which code you want to submit. A submission should be a set of changes that addresses one issue in the Google Cloud Platform Samples repo [http://code.google.com/p/google-cloud-platform-samples/issues/list issue tracker]. Please don't mix more than one logical change per submittal, because it makes the history hard to follow. If you want to make a change that doesn't have a corresponding issue in the issue tracker, please create one.
-1. Also, coordinate with team members that are listed on the issue in question. This ensures that work isn't being duplicated and communicating your plan early also generally leads to better patches.
-1. Ensure that your code adheres to the existing style in the sample to which you are contributing.
-1. Ensure that there are unit tests for your code. 
 1. Sign a Contributor License Agreement.
-1. Use the `upload.py` script to upload your patches to [http://codereview.appspot.com codereview.appspot.com] for review.
+1. Fork the desired repo, make and test your changes and submit a pull request. A pull request should addresses one issue in the repo. Please don't mix more than one logical change per pull request, because it makes the history hard to follow.
+1. Coordinate with team members that are listed on the repo in question. This ensures that work isn't being duplicated and communicating your plan early also generally leads to better patches.
+1. Ensure that your code adheres to the existing style in the sample to which you are contributing. Refer to the [Google Cloud Platform Samples Style Guide] for more details.
+1. Ensure that there are unit tests for your code, which you have executed.
 
 ## Submitting a sample
 
