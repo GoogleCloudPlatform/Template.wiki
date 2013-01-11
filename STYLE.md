@@ -8,5 +8,5 @@ This table displays the recommended style guide and link tool to be used for eac
   <tr><td>Java</td><td><a target="_new" href="http://www.oracle.com/technetwork/java/javase/documentation/codeconvtoc-136057.html">Oracle’s Java Style Guide</a></td><td><a target="_new" href="http://www.vogella.com/articles/Checkstyle/article.html">Checkstyle</a></td></tr>
   <tr><td>Javascript</td><td><a target="_new" href="http://javascript.crockford.com/code.html">Crockford’s Style Guide</a></td><td><a target="_new" href="http://www.jslint.com/">JSlint</a></td></tr>
   <tr><td>Go</td><td><a target="_new" href="http://golang.org/cmd/gofmt/">gofmt</a></td><td><a target="_new" href="http://golang.org/cmd/gofmt/">gofmt</a></td></tr>
-  <tr><td>C#</td><td><a target="_new" href="https://sites.google.com/a/google.com/ads-devrel/resources/csharp-coding-standards">Java style deviations</a></td><td>N/A</td></tr>
+  <tr><td>C#</td><td>N/A</td><td>N/A</td></tr>
 </table>
