@@ -8,7 +8,7 @@ The [GoogleCloudPlatform Github Organization](https://github.com/GoogleCloudPlat
 
 * Coding Style Guides ([STYLE.html](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE.html))
 
-Current list of support apps by product area:
+Current list of supported apps by product area:
 
 * Google App Engine
 * Google Compute Engine
