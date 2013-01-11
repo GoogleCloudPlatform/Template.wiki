@@ -13,9 +13,9 @@ How do I, as a developer, start working on the project?
 ## Testing
 How do I run the project's automated tests?
 
-### Unit Tests
+* Unit Tests
 
-### Integration Tests
+* Integration Tests
 
 ## Deploying
 
