@@ -17,13 +17,15 @@ _How do I run the project's automated tests?_
 
 ### Integration Tests
 
-Deploying
-How to setup the deployment environment
+## Deploying
 
-Addons, packages, or other dependencies required for deployment.
-Required environment variables or credentials not included in git.
-Monitoring services and logging.
-How to deploy
+### How to setup the deployment environment
+
+* Addons, packages, or other dependencies required for deployment.
+* Required environment variables or credentials not included in git.
+* Monitoring services and logging.
+
+### How to deploy
 
 Troubleshooting & Useful Tools
 Examples of common tasks
