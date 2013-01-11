@@ -27,18 +27,19 @@ How do I run the project's automated tests?
 
 ### How to deploy
 
-Troubleshooting & Useful Tools
-Examples of common tasks
+## Troubleshooting & Useful Tools
 
-e.g.
-How to make curl requests while authenticated via oauth.
-How to monitor background jobs.
-How to run the app through a proxy.
-Contributing changes
-Internal git workflow
-Pull request guidelines
-Tracker project
-Google group
-irc channel
-"Please open github issues"
-License
+### Examples of common tasks
+
+> e.g.
+> How to make curl requests while authenticated via oauth.
+> How to monitor background jobs.
+> How to run the app through a proxy.
+
+## Contributing changes
+
+* See CONTRIB.md
+
+## Licensing
+
+* See LICENSE.md
