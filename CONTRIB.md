@@ -9,7 +9,7 @@ Please fill out either the individual or corporate Contributor License Agreement
   * If you are an individual writing original source code and you're sure you own the intellectual property, then you'll need to sign an [individual CLA](http://code.google.com/legal/individual-cla-v1.0.html).
   * If you work for a company that wants to allow you to contribute your work the GoogleCloudPlatform organization, then you'll need to sign a [corporate CLA](http://code.google.com/legal/corporate-cla-v1.0.html).
 
-Follow either of the two links above to access the appropriate CLA and instructions for how to sign and return it. Once we receive it, we'll add you to the official list of contributors and be able to accept your patches.
+Follow either of the two links above to access the appropriate CLA and instructions for how to sign and return it. Once we receive it, we'll add you to the official list of contributors and be able to accept your pull requests.
 
 ## Submitting Patches
 
@@ -19,48 +19,10 @@ Follow either of the two links above to access the appropriate CLA and instructi
 1. Ensure that your code adheres to the existing style in the sample to which you are contributing. Refer to the [Google Cloud Platform Samples Style Guide] for more details.
 1. Ensure that your code has an appropriate set of unit tests, which you have executed.
 
-## Submitting a sample
+## Submitting a new sample app
 
 Same procedure as for submitting patches, but with the additional provisions:
 
-  # Clone this project as your starting point, because it contains a default README and CONTRIB file.
-  # Start with the Try-Prediction sample as a template for how your sample should be structured.
-
-### Using `upload.py` and the code review site
-
-*Note* that if you have 2-factor authentication turned on for your account then you will need to go to https://google.com/accounts, Select Security Tab, then Edit "Authorizing applications and sites" and add an application specific password for upload.py.
-
-The following command: 
-
-{{{
-$ python upload.py
-}}}
-
-will prompt you for any required input and submit your code to the review site. `upload.py` is created by the [http://code.google.com/p/rietveld Rietveldt project], and the documents on their wiki plus `upload.py --help` can help if you need more detailed instructions. There is also an article [http://code.google.com/p/rietveld/wiki/CodeReviewHelp here] on how to go through the code review process.
-
-Once the code review has started you may be asked to make changes to your code. Once you have made those changes run `upload.py` again to update the patch. You will need to know the codereview issue number. Assuming it is 123456:
-
-{{{
-$ python upload.py -i 123456
-}}}
-
-== Submitting Your Approved Code ==
-
-When you submit make sure to add a link to where the code was reviewed in the commit message, along with a good description of the change:
-
-{{{
-This change blah blah blah.
-
-Reviewed in http://codereview.appspot.com/123456/.
-}}}
-
-If there is an associated issue also add this line
-to the commit message, which will automatically mark
-the issue as closed.
-
-{{{
-Fixes issue #nnnn.
-}}}
-
-Once the issue is committed, go back and add a link to the commit to
-the review, and mark the review as completed.
+* Create your repo in the GoogleCloudPlatform organization.
+* Clone the default README and CONTRIB files from this project.
+* Instead of a pull request 
