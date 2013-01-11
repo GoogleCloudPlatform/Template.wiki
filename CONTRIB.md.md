@@ -16,7 +16,7 @@ Follow either of the two links above to access the appropriate CLA and instructi
 1. Sign a Contributor License Agreement.
 1. Fork the desired repo, make and test your changes and submit a pull request. A pull request should addresses one issue in the repo. Please don't mix more than one logical change per pull request, because it makes the history hard to follow.
 1. Coordinate with team members that are listed on the repo in question. This ensures that work isn't being duplicated and communicating your plan early also generally leads to better patches.
-1. Ensure that your code adheres to the existing style in the sample to which you are contributing. Refer to the [Google Cloud Platform Samples Style Guide] for more details.
+1. Ensure that your code adheres to the existing style in the sample to which you are contributing. Refer to the [Google Cloud Platform Samples Style Guide](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE.md) for more details.
 1. Ensure that your code has an appropriate set of unit tests, which you have executed.
 
 ## Submitting a new sample app
