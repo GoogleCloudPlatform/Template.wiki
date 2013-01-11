@@ -11,7 +11,7 @@ Please fill out either the individual or corporate Contributor License Agreement
 
 Follow either of the two links above to access the appropriate CLA and instructions for how to sign and return it. Once we receive it, we'll add you to the official list of contributors and be able to accept your patches.
 
-== Submitting Patches ==
+## Submitting Patches
 
   # Decide which code you want to submit. A submission should be a set of changes that addresses one issue in the Google Cloud Platform Samples repo [http://code.google.com/p/google-cloud-platform-samples/issues/list issue tracker]. Please don't mix more than one logical change per submittal, because it makes the history hard to follow. If you want to make a change that doesn't have a corresponding issue in the issue tracker, please create one.
   # Also, coordinate with team members that are listed on the issue in question. This ensures that work isn't being duplicated and communicating your plan early also generally leads to better patches.
