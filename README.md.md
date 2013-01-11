@@ -7,8 +7,8 @@ Include authorship, support contact and release information.
 ## Project Setup, Installation, and Configuration
 How do I, as a developer, start working on the project?
 
-What dependencies does it have (where are they expressed) and how do I install them?
-Can I see the project working before I change anything?
+1. What dependencies does it have (where are they expressed) and how do I install them?
+1. Can I see the project working before I change anything?
 
 ## Testing
 How do I run the project's automated tests?
