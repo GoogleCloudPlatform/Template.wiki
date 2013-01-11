@@ -4,7 +4,7 @@ This table displays the recommended style guide and link tool to be used for eac
   <tr><th>Language</th><th>Style Guide</th><th>Lint Tool</th></tr>
   <tr><td>Python</td><td><a target="_new" href="http://www.python.org/dev/peps/pep-0008/">PEP 8</a></td><td><a target="_new" href="https://github.com/jcrocholl/pep8">pep8.py</a> or <a target="_new" href="http://pypi.python.org/pypi/pylint">pylint</a></td></tr>
   <tr><td>Ruby</td><td><a target="_new" href="http://www.caliban.org/ruby/rubyguide.shtml">rubyguide</a></td><td>N/A</td></tr>
-  <tr><td>PHP</td><td>Apache PHP Style Guide</td><td>PHP Sniffer</td></tr>
+  <tr><td>PHP</td><td><a target="_new" href="https://svn.apache.org/repos/asf/shindig/trunk/php/docs/style-guide.html">Apache PHP Style Guide</a></td><td><a target="_new" href="http://pear.php.net/package/PHP_CodeSniffer">PHP Sniffer</a></td></tr>
   <tr><td>Java</td><td>Oracle’s Java Style Guide</td><td>Checkstyle#</td></tr>
   <tr><td>Javascript</td><td>Crockford’s Style Guide</td><td>JSlint</td></tr>
   <tr><td>Go</td><td>gofmt</td><td>gofmt</td></tr>
