@@ -2,7 +2,7 @@ This table displays the recommended style guide and link tool to be used for eac
 
 <table>
   <tr><th>Language</th><th>Style Guide</th><th>Lint Tool</th></tr>
-  <tr><td>Python</td><td>PEP 8</td><td>pip8.py or pylint</td></tr>
+  <tr><td>Python</td><td>[PEP 8](http://www.python.org/dev/peps/pep-0008/)</td><td>pip8.py or pylint</td></tr>
   <tr><td>Ruby</td><td>rubyguide</td><td>N/A</td></tr>
   <tr><td>PHP</td><td>Apache PHP Style Guide</td><td>PHP Sniffer</td></tr>
   <tr><td>Java</td><td>Oracle’s Java Style Guide</td><td>Checkstyle#</td></tr>
