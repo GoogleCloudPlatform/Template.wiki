@@ -11,7 +11,7 @@ _How do I, as a developer, start working on the project?_
 1. _Can I see the project working before I change anything?_
 
 ## Testing
-How do I run the project's automated tests?
+_How do I run the project's automated tests?_
 
 ### Unit Tests
 
