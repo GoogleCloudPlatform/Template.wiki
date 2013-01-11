@@ -1,8 +1,6 @@
-#summary How to become a contributor and submit your own code
+# How to become a contributor and submit your own code
 
-= How to become a contributor and submit your own code =
-
-== Contributor License Agreements ==
+## Contributor License Agreements
 
 We'd love to accept your sample apps and patches! However, before we can take them, we have to jump a couple of legal hurdles.
 
@@ -23,14 +21,14 @@ Follow either of the two links above to access the appropriate CLA and instructi
   # Use the `upload.py` script to upload your patches to [http://codereview.appspot.com codereview.appspot.com] for review.
 
 
-== Submitting a sample ==
+## Submitting a sample
 
 Same procedure as for submitting patches, but with the additional provisions:
 
   # Add a README file following the format below.
   # Start with the Try-Prediction sample as a template for how your sample should be structured.
 
-=== Using `upload.py` and the code review site ===
+### Using `upload.py` and the code review site
 
 *Note* that if you have 2-factor authentication turned on for your account then you will need to go to https://google.com/accounts, Select Security Tab, then Edit "Authorizing applications and sites" and add an application specific password for upload.py.
 
