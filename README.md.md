@@ -1,17 +1,17 @@
 ## Project
 
-_Description: What does this project do and who does it serve?_
+Description: What does this project do and who does it serve?
 
-_Include authorship, support contact and release information._
+Include authorship, support contact and release information.
 
 ## Project Setup, Installation, and Configuration
 _How do I, as a developer, start working on the project?_
 
-1. _What dependencies does it have (where are they expressed) and how do I install them?_
-1. _Can I see the project working before I change anything?_
+1. What dependencies does it have (where are they expressed) and how do I install them?
+1. Can I see the project working before I change anything?
 
 ## Testing
-_How do I run the project's automated tests?_
+How do I run the project's automated tests?
 
 ### Unit Tests
 
