@@ -4,7 +4,7 @@ The [GoogleCloudPlatform Github Organization](https://github.com/GoogleCloudPlat
 
 * Default [README](https://github.com/GoogleCloudPlatform/Home/wiki/Home/README) file
 
-* [Google Cloud Platform Style Guide](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE)
+* [Style Guide](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE)
 
 Current list of support apps by product area:
 
