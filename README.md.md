@@ -5,7 +5,7 @@ Description: What does this project do and who does it serve?
 Include authorship, support contact and release information.
 
 ## Project Setup, Installation, and Configuration
-_How do I, as a developer, start working on the project?_
+How do I, as a developer, start working on the project?
 
 1. What dependencies does it have (where are they expressed) and how do I install them?
 1. Can I see the project working before I change anything?
