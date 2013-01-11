@@ -13,13 +13,12 @@ Follow either of the two links above to access the appropriate CLA and instructi
 
 ## Submitting Patches
 
-  # Decide which code you want to submit. A submission should be a set of changes that addresses one issue in the Google Cloud Platform Samples repo [http://code.google.com/p/google-cloud-platform-samples/issues/list issue tracker]. Please don't mix more than one logical change per submittal, because it makes the history hard to follow. If you want to make a change that doesn't have a corresponding issue in the issue tracker, please create one.
-  # Also, coordinate with team members that are listed on the issue in question. This ensures that work isn't being duplicated and communicating your plan early also generally leads to better patches.
-  # Ensure that your code adheres to the existing style in the sample to which you are contributing.
-  # Ensure that there are unit tests for your code. 
-  # Sign a Contributor License Agreement.
-  # Use the `upload.py` script to upload your patches to [http://codereview.appspot.com codereview.appspot.com] for review.
-
+1.  Decide which code you want to submit. A submission should be a set of changes that addresses one issue in the Google Cloud Platform Samples repo [http://code.google.com/p/google-cloud-platform-samples/issues/list issue tracker]. Please don't mix more than one logical change per submittal, because it makes the history hard to follow. If you want to make a change that doesn't have a corresponding issue in the issue tracker, please create one.
+1. Also, coordinate with team members that are listed on the issue in question. This ensures that work isn't being duplicated and communicating your plan early also generally leads to better patches.
+1. Ensure that your code adheres to the existing style in the sample to which you are contributing.
+1. Ensure that there are unit tests for your code. 
+1. Sign a Contributor License Agreement.
+1. Use the `upload.py` script to upload your patches to [http://codereview.appspot.com codereview.appspot.com] for review.
 
 ## Submitting a sample
 
