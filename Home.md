@@ -1,4 +1,6 @@
-The [GoogleCloudPlatform Github Organization](https://github.com/GoogleCloudPlatform) contains well documented, complete sample applications illustrating use of the Google Cloud Platform. Anyone is welcome to share applications and patches to this organization. [Here's some information about how to become a contributor and submit your own code](/wiki/CONTRIB).
+The [GoogleCloudPlatform Github Organization](https://github.com/GoogleCloudPlatform) contains well documented, complete sample applications illustrating use of the Google Cloud Platform. Anyone is welcome to share applications and patches to this organization. 
+
+* [How to become a contributor and submit your own code](https://github.com/GoogleCloudPlatform/Home/wiki/CONTRIB).
 
 Current list of support apps by product area:
 
