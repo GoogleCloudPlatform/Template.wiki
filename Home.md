@@ -2,7 +2,7 @@ The [GoogleCloudPlatform Github Organization](https://github.com/GoogleCloudPlat
 
 * [How to become a contributor](https://github.com/GoogleCloudPlatform/Home/wiki/CONTRIB).
 
-* Default [README](https://github.com/GoogleCloudPlatform/Home/wiki/Home/README) file
+* [Default README file](https://github.com/GoogleCloudPlatform/Home/wiki/Home/README)
 
 * [Style Guide](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE)
 
