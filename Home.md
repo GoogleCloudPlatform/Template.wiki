@@ -2,11 +2,11 @@ The [GoogleCloudPlatform Github Organization](https://github.com/GoogleCloudPlat
 
 * Contributor instructions ([CONTRIB.md](https://github.com/GoogleCloudPlatform/Home/wiki/CONTRIB.md))
 
-* Project description file [README.md](https://github.com/GoogleCloudPlatform/Home/wiki/Home/README.md)
+* Project description file ([README.md](https://github.com/GoogleCloudPlatform/Home/wiki/Home/README.md))
 
-* Apache 2.0 License file [LICENSE.md](https://github.com/GoogleCloudPlatform/Home/wiki/Home/LICENSE.md)
+* Apache 2.0 License file ([LICENSE.md](https://github.com/GoogleCloudPlatform/Home/wiki/Home/LICENSE.md))
 
-* [Style Guide](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE)
+* Coding Style Guides [STYLE.html](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE.html)
 
 Current list of support apps by product area:
 
