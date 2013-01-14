@@ -1,6 +1,6 @@
 The [Google Cloud Platform Github Organization](https://github.com/GoogleCloudPlatform) contains well documented, complete sample applications illustrating use of the Google Cloud Platform. Anyone is welcome to share applications and patches to this organization. 
 
-* Contributor instructions ([CONTRIB.md](https://github.com/GoogleCloudPlatform/Home/wiki/CONTRIB.md))
+* Contributor instructions ([CONTRIB.md](https://github.com/GoogleCloudPlatform/CONTRIB.md))
 
 * Project description file ([README.md](https://github.com/GoogleCloudPlatform/Home/wiki/README.md))
 
