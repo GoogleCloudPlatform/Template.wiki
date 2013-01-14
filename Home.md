@@ -2,9 +2,9 @@ The [Google Cloud Platform Github Organization](https://github.com/GoogleCloudPl
 
 * Contributor instructions ([CONTRIB.md](https://github.com/GoogleCloudPlatform/Home/blob/master/CONTRIB.md))
 
-* Project description file ([README.md](https://github.com/GoogleCloudPlatform/Home/wiki/README.md))
+* Project description file ([README.md](https://github.com/GoogleCloudPlatform/Home/blob/master/README.md))
 
-* Apache 2.0 License file ([LICENSE.md](https://github.com/GoogleCloudPlatform/Home/wiki/LICENSE.md))
+* Apache 2.0 License file ([LICENSE.md](https://github.com/GoogleCloudPlatform/Home/blob/master/LICENSE.md))
 
 * Coding Style Guides ([STYLE.html](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE.html))
 
