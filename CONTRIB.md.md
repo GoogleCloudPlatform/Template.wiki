@@ -24,6 +24,6 @@ Follow either of the two links above to access the appropriate CLA and instructi
 
 Same procedure as for submitting patches, but with the additional provisions:
 
-* Create your repo in the GoogleCloudPlatform organization.
-* Clone the default README.md, LICENSE.md, and CONTRIB.md files from this project.
-* Instead of a pull request 
+* Request creation of a boilerplate repo in the GoogleCloudPlatform organization.
+* One of the organization owners will create a public repo for you with a default copy of README.md, LICENSE.md, and CONTRIB.md files from this project.
+* Proceed with submitting your code via the steps above for submitting a patch.
