@@ -18,7 +18,7 @@ Follow either of the two links above to access the appropriate CLA and instructi
 1. Fork the desired repo, make and test your changes
 1. Ensure that your code adheres to the existing style in the sample to which you are contributing. Refer to the [Google Cloud Platform Samples Style Guide](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE.html) for the recommended coding standards for this organization. In the event the existing style conflicts with the recommended style, the former takes precedence over the latter.
 1. Ensure that your code has an appropriate set of unit tests, which you have executed.
-1. Submit a pull request. A pull request should addresses one issue in the repo. Please don't mix more than one logical change per pull request, because it makes the history hard to follow.
+1. Submit a pull request. A pull request should address one issue in the repo. Please don't mix more than one logical change per pull request, because it makes the history hard to follow.
 
 ## Submitting a new sample app
 
