@@ -1,12 +1,12 @@
 The [Google Cloud Platform Github Organization](https://github.com/GoogleCloudPlatform) contains well documented, complete sample applications illustrating use of the Google Cloud Platform. Anyone is welcome to share applications and patches to this organization. 
 
-* Contributor instructions ([CONTRIB.md](https://github.com/GoogleCloudPlatform/Home/blob/master/CONTRIB.md))
+* Contributor instructions ([CONTRIB.md](https://github.com/GoogleCloudPlatform/Template/blob/master/CONTRIB.md))
 
-* Project description file ([README.md](https://github.com/GoogleCloudPlatform/Home/blob/master/README.md))
+* Project description file ([README.md](https://github.com/GoogleCloudPlatform/Template/blob/master/README.md))
 
-* Apache 2.0 License file ([LICENSE.md](https://github.com/GoogleCloudPlatform/Home/blob/master/LICENSE.md))
+* Apache 2.0 License file ([LICENSE.md](https://github.com/GoogleCloudPlatform/Template/blob/master/LICENSE.md))
 
-* Coding Style Guides ([STYLE.html](https://github.com/GoogleCloudPlatform/Home/wiki/STYLE.html))
+* Coding Style Guides ([STYLE.html](https://github.com/GoogleCloudPlatform/Template/wiki/STYLE.html))
 
 Google Cloud Platform product specific documentation:
 
