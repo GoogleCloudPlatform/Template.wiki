@@ -11,8 +11,8 @@ The [Google Cloud Platform Github Organization](https://github.com/GoogleCloudPl
 Google Cloud Platform product specific documentation:
 
 * [Google App Engine](https://developers.google.com/appengine/)
-* [Google Compute Engine](https://developers.google.com/compute/)
-* [Google Cloud Storage](https://developers.google.com/storage/)
 * [Google BigQuery](https://developers.google.com/bigquery/)
+* [Google Cloud Storage](https://developers.google.com/storage/)
 * [Google Cloud SQL](https://developers.google.com/cloud-sql/)
+* [Google Compute Engine](https://developers.google.com/compute/)
 * [Google Prediction API](https://developers.google.com/prediction/)
