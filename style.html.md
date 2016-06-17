@@ -1,4 +1,4 @@
-This table displays the recommended style guide and link tool to be used for each languages supported in the Google Cloud Platform samples organization.
+This table displays the recommended style guide and lint tool to be used for each languages supported in the Google Cloud Platform samples organization.
 
 | Language   | Style Guide                      | Lint Tool           
 | ---------- | -------------------------------- | ---------------------
