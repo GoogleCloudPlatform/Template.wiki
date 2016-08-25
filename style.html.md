@@ -7,7 +7,7 @@ This table displays the recommended style guide and lint tool to be used for eac
 | PHP        | [PSR2][psr2] and [PSR4][psr4]    | [PHP CS Fixer][php-lint]
 | Java       | [Google Style Guide][java-style] | [Checkstyle][java-lint]
 | Javascript | [Google Style Guide][js-style]   | [JSHint][js-lint]
-| Go         | [gofmt][go-style]                | [golint][go-lint]
+| Go         | Ensure that your sample is formatted using [gofmt](https://golang.org/cmd/gofmt/) | and that it passes [go vet](https://golang.org/cmd/vet/) without errors or warnings. |
 | C#         | [framework code style][cs-style] | codeformatter
 
 [python-style]: http://www.python.org/dev/peps/pep-0008/
