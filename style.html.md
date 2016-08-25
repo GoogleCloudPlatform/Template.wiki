@@ -8,7 +8,7 @@ This table displays the recommended style guide and lint tool to be used for eac
 | Java       | [Google Style Guide][java-style] | [Checkstyle][java-lint]
 | Javascript | [Google Style Guide][js-style]   | [JSHint][js-lint]
 | Go         | [gofmt][go-style]                | [golint][go-lint]
-| C#         | [framework code style][cs-style] | [codeformatter][cs-lint]
+| C#         | [framework code style][cs-style] | codeformatter
 
 [python-style]: http://www.python.org/dev/peps/pep-0008/
 [python-lint]: https://pypi.python.org/pypi/flake8
@@ -26,4 +26,5 @@ This table displays the recommended style guide and lint tool to be used for eac
 [go-style]: http://golang.org/cmd/gofmt/
 [go-lint]: https://github.com/golang/lint
 [cs-style]: https://github.com/dotnet/corefx/blob/master/Documentation/coding-guidelines/coding-style.md
-[cs-lint]: https://g3doc.corp.google.com/devrel/cloud/g3doc/programs-engineering/subgroups/CSharpDotNet/policy.md?cl=107960528#code-style
+
+Your language isn't listed here? Sorry, but the Google Cloud Platform team doesn't have resources to maintain samples in other languages. Consider sending a pull request to link to your project in the [Awesome List for Google Cloud Platform](https://github.com/GoogleCloudPlatform/awesome-google-cloud).
