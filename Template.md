@@ -6,7 +6,7 @@ The [Google Cloud Platform Github Organization](https://github.com/GoogleCloudPl
 
 * Apache 2.0 License file ([LICENSE](https://github.com/GoogleCloudPlatform/Template/blob/master/LICENSE))
 
-* Coding Style Guides ([STYLE.html](https://github.com/GoogleCloudPlatform/Template/wiki/STYLE.html))
+* Coding Style Guides / How to Contribute New Samples ([STYLE.html](https://github.com/GoogleCloudPlatform/Template/wiki/STYLE.html))
 
 Google Cloud Platform [product specific documentation](https://cloud.google.com/products/):
 
